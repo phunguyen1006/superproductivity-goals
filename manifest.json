@@ -1,0 +1,36 @@
+{
+  "id": "super-productivity-goals",
+  "name": "Goals",
+  "version": "2.0.2",
+  "manifestVersion": 1,
+  "minSupVersion": "18.19.0",
+  "description": "Project goals with milestone Kanban and task-based progress for Super Productivity.",
+  "author": "Super Productivity Goals contributors",
+  "iFrame": true,
+  "sidePanel": false,
+  "isSkipMenuEntry": false,
+  "uiKit": true,
+  "icon": "icon.svg",
+  "permissions": [
+    "getTasks",
+    "getArchivedTasks",
+    "getAllProjects",
+    "addProject",
+    "updateProject",
+    "addTask",
+    "selectTask",
+    "showSnack",
+    "persistDataSynced",
+    "loadSyncedData",
+    "downloadFile"
+  ],
+  "hooks": [
+    "taskCreated",
+    "taskComplete",
+    "taskUpdate",
+    "taskDelete",
+    "anyTaskUpdate",
+    "projectListUpdate",
+    "persistedDataChanged"
+  ]
+}
